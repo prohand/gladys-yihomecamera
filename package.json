@@ -1,6 +1,6 @@
 {
   "name": "gladys-yihomecamera",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Gladys Assistant external integration for Yi Home cameras running the yi-hack firmware (local network).",
   "type": "module",
